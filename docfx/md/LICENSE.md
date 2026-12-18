@@ -1,6 +1,6 @@
 # MIT License
 
-Copyright (C) 2025 Chukwuebuka Ibenegbu
+Copyright (C) 2027 Chukwuebuka Ibenegbu
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
